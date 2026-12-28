@@ -1,0 +1,12 @@
+
+# Compiled C++ programs
+sum
+swap
+even.odd
+largest_of_three
+
+# Debugging generated files
+*.dSYM/
+
+# macOS files
+.DS_Store
